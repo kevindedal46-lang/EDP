@@ -1,0 +1,181 @@
+Product photo credits
+
+The following product photographs are from Wikimedia Commons. They are used
+under the listed licenses; the linked file pages provide the original context.
+
+product-apple-watch-series-10.jpg
+  Apple Watch Series 10.jpeg
+  Artist: KK IN HK
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.jpeg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-canon-eos-r50.jpg
+  Canon EOS R50, White, 3.jpg
+  Artist: Kent Madsen
+  License: CC BY-SA 2.0
+  Source: https://commons.wikimedia.org/wiki/File:Canon_EOS_R50,_White,_3.jpg
+  License: https://creativecommons.org/licenses/by-sa/2.0/
+
+product-dji-osmo-pocket-3.jpg
+  DJI Osmo Pocket 3 - 1.jpg
+  Artist: Kyu3a
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:DJI_Osmo_Pocket_3_-_1.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-fujifilm-x-s20.jpg
+  Fujifilm X-S20 19 aug 2023a.jpg
+  Artist: 昼落ち
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Fujifilm_X-S20_19_aug_2023a.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-garmin-venu-3.jpg
+  Garmin Venu 3 (a).JPG
+  Artist: C. Stadler/Bwag
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Garmin_Venu_3_(a).JPG
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-logitech-mx-master-3s.jpg
+  Logitech MX Master 3S HS19.jpg
+  Artist: Hayden Schiff
+  License: CC BY 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Logitech_MX_Master_3S_HS19.jpg
+  License: https://creativecommons.org/licenses/by/4.0/
+
+product-samsung-galaxy-ring.jpg
+  Galaxy Ring.jpg
+  Artist: Miyako Fujimiya
+  License: CC BY 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Galaxy_Ring.jpg
+  License: https://creativecommons.org/licenses/by/4.0/
+
+product-microsoft-surface-dock.jpg
+  SurfaceDock.jpg
+  Artist: Munzimus Octavius
+  License: CC BY 4.0
+  Source: https://commons.wikimedia.org/wiki/File:SurfaceDock.jpg
+  License: https://creativecommons.org/licenses/by/4.0/
+
+product-amazon-echo-dot-5.jpg
+  Amazon Echo Dot 5th Generation With Clock.jpg
+  Artist: TaurusEmerald
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_5th_Generation_With_Clock.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-google-nest-hub.jpg
+  Google Nest Hub.jpg
+  Artist: Grace Duggan
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Google_Nest_Hub.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-macbook-air-m3.jpg
+  M2 Macbook Air Midnight model - 1.jpg
+  Artist: KKPCW (Kyu3)
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:M2_Macbook_Air_Midnight_model_-_1.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+  Note: The source photo depicts the visually similar M2 MacBook Air.
+
+product-lenovo-ideapad-flex14.jpg
+  Lenovo IdeaPad Flex14 laptop.jpg
+  Artist: Info-farmer
+  License: CC0 1.0
+  Source: https://commons.wikimedia.org/wiki/File:Lenovo_IdeaPad_Flex14_laptop.jpg
+  License: https://creativecommons.org/publicdomain/zero/1.0/
+
+product-jbl-headphones.jpg
+  JBL LIVE 650 BTNC (Over-Ear Noise Cancelling Headphone). (51127342181).jpg
+  Artist: MIKI Yoshihito
+  License: CC BY 2.0
+  Source: https://commons.wikimedia.org/wiki/File:JBL_LIVE_650_BTNC_%28Over-Ear_Noise_Cancelling_Headphone%29._%2851127342181%29.jpg
+  License: https://creativecommons.org/licenses/by/2.0/
+
+product-sony-wh-ch510.jpg
+  Sony WH-CH510 Bluetooth Over-Ear Headphone.jpg
+  Artist: RPSkokie
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Sony_WH-CH510_Bluetooth_Over-Ear_Headphone.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-keychron-k8.jpg
+  Keychron K8 Non-Backlight Wireless Mechanical Keyboard (closeup).jpg
+  Artist: Triple-green
+  License: CC BY 2.0
+  Source: https://commons.wikimedia.org/wiki/File:Keychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_%28closeup%29.jpg
+  License: https://creativecommons.org/licenses/by/2.0/
+  Note: The source photo depicts the similar Keychron K8 keyboard.
+
+product-anker-usb-c-hub.jpg
+  Anker PowerExpand 8-in-1-2186.jpg
+  Artist: Raimond Spekking
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Anker_PowerExpand_8-in-1-2186.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-anker-power-bank.jpg
+  Portable power bank.jpg
+  Artist: Santeri Viinamäki
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Portable_power_bank.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-benq-projector.jpg
+  Benq Projector 02.jpg
+  Artist: Hp.Baumeler
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Benq_Projector_02.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-epson-projector.jpg
+  Epson EB-U04-5357.jpg
+  Artist: Raimond Spekking
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5357.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-portable-projector.jpg
+  Sony Portable Ultra Short Throw Projector (26089157293).jpg
+  Artist: Maurizio Pesce
+  License: CC BY 2.0
+  Source: https://commons.wikimedia.org/wiki/File:Sony_Portable_Ultra_Short_Throw_Projector_%2826089157293%29.jpg
+  License: https://creativecommons.org/licenses/by/2.0/
+
+product-pico-projector.jpg
+  AAXATech P1 Pico Projector 2009.jpg
+  Artist: aaxatech
+  License: CC BY 2.0
+  Source: https://commons.wikimedia.org/wiki/File:AAXATech_P1_Pico_Projector_2009.jpg
+  License: https://creativecommons.org/licenses/by/2.0/
+
+product-philips-hue-kit.jpg
+  Philips Hue hub and 2 bulbs.jpg
+  Artist: Sho Hashimoto
+  License: CC BY 2.0
+  Source: https://commons.wikimedia.org/wiki/File:Philips_Hue_hub_and_2_bulbs.jpg
+  License: https://creativecommons.org/licenses/by/2.0/
+
+product-smart-indoor-camera.jpg
+  Vandal dome-style security camera next to signage on exterior of Target store.jpg
+  Artist: Myotus
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Vandal_dome-style_security_camera_next_to_signage_on_exterior_of_Target_store.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-wireless-charger-stand.jpg
+  JUPW1107NP MagSafe 15W Wireless Charging Stand.jpg
+  Artist: KKPCW (Kyu3)
+  License: CC BY-SA 4.0
+  Source: https://commons.wikimedia.org/wiki/File:JUPW1107NP_MagSafe_15W_Wireless_Charging_Stand.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+
+product-anker-usb-c-charger.jpg
+  Silicon vs GaN 30W USB-C chargers.jpg
+  Artist: 4300streetcar
+  License: CC BY 4.0
+  Source: https://commons.wikimedia.org/wiki/File:Silicon_vs_GaN_30W_USB-C_chargers.jpg
+  License: https://creativecommons.org/licenses/by/4.0/

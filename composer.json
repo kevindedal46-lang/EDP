@@ -1,0 +1,11 @@
+{
+  "require": {
+    "phpmailer/phpmailer": "^6.9",
+    "google/apiclient": "^2.16"
+  },
+  "autoload": {
+    "classmap": [
+      "vendor/phpmailer/phpmailer/src"
+    ]
+  }
+}
